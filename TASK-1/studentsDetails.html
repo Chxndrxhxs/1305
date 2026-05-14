@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 30px;
+            }
+        .container {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: 550px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        .field {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .field label {
+            width: 150px;
+            font-weight: 600;
+            text-align: left;
+            padding-right: 15px;
+            font-size: 14px;
+        }
+        .field input {
+            flex: 0.85;
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .field input:focus {
+            border-color: #4a90d9;
+            outline: none;
+        }
+        .sub-btn {
+            display: block;
+            margin: 0 auto;
+            width: 20%;
+            padding: 10px;
+            background: #4a90d9;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .sub-btn:hover {
+            background: #357abd;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Details</h1>
+        <form action="viewStudents.html">
+            <div class="field"><label for="studentname">Student Name:</label>
+            <input type="text" name="studentname" id="studentname" placeholder="Enter your first name"></div>
+        
+            <div class="field"><label for="lastname">Last Name:</label>
+            <input type="text" name="lastname" id="lastname" placeholder="Enter your last name"></div>
+            <div class="field"><label for="email">Student Email:</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email address"></div>
+            <button type="submit" class="sub-btn">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
